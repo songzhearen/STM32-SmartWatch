@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<manifest package="com.watch.qtapp" xmlns:android="http://schemas.android.com/apk/res/android" android:versionName="0.1.0" android:versionCode="1">
+
+    <!-- Force SDK versions to prevent Qt Creator from using invalid android-36.1 -->
+
+
+    <!-- Bluetooth Classic permissions -->
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+
+    <!-- Android 12+ (API 31+) fine-grained Bluetooth permissions -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation"/>
+
+    <!-- Required for discovering Bluetooth devices on older Android -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+
+    <!-- Declare use of Bluetooth Classic (not only BLE) -->
+    <uses-feature android:name="android.hardware.bluetooth" android:required="true"/>
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="false"/>
+
+    <application android:label="任家昊的手表" android:allowBackup="true" android:fullBackupOnly="true" android:theme="@style/AppTheme">
+
+        <activity android:name="org.qtproject.qt.android.bindings.QtActivity" android:label="watch" android:configChanges="orientation|uiMode|screenLayout|screenSize|smallestScreenSize|layoutDirection|locale|fontScale|keyboard|keyboardHidden|navigation|mcc|mnc|density" android:launchMode="singleTop" android:exported="true" android:screenOrientation="unspecified">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <meta-data android:name="android.app.lib_name" android:value="appwatchandroidappQT"/>
+            <meta-data android:name="android.app.background_running" android:value="false"/>
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,41 @@
+{
+  "txBufferSize": 21,
+  "vectors": [
+    {
+      "name": "connection_key",
+      "hex": "a0b691df929a92908d86df9099df9286df9e888da0"
+    },
+    {
+      "name": "heart_key",
+      "hex": "f596879ed1ab979adf93908c8bdf979a9e8d8bd1f5"
+    },
+    {
+      "name": "name_packet_sample",
+      "input": {
+        "name": "Alice-01"
+      },
+      "hex": "b1416c6963652d30310000000000000000000023b1"
+    },
+    {
+      "name": "name_packet_empty_fallback",
+      "input": {
+        "name": "***"
+      },
+      "hex": "b145766572796f6e650000000000000000000023b1"
+    },
+    {
+      "name": "alarm_packet_null",
+      "input": {
+        "alarm": null
+      },
+      "hex": "d3fa000000000000000000000000000000000000d3"
+    },
+    {
+      "name": "alarm_packet_set",
+      "input": {
+        "alarm": [7, 30, 0]
+      },
+      "hex": "d3000000071e0000010000000000000000000000d3"
+    }
+  ]
+}

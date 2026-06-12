@@ -1,0 +1,33 @@
+# Build outputs
+build/
+Debug/
+Release/
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.dep
+*.sct
+*.htm
+*.html
+
+# IDE and local user state
+*.user
+*.uvoptx
+*.uvguix.*
+DebugConfig/
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+

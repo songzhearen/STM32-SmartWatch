@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/res/drawable">
+        <file alias="hearbeat.png">resources/res/drawable/hearbeat.png</file>
+        <file alias="spo2.png">resources/res/drawable/spo2.png</file>
+        <file alias="watch.png">resources/res/drawable/watch.png</file>
+        <file alias="battery.png">resources/res/drawable/battery.png</file>
+        <file alias="alarm.png">resources/res/drawable/alarm.png</file>
+        <file alias="bad.png">resources/res/drawable/bad.png</file>
+        <file alias="check.png">resources/res/drawable/check.png</file>
+        <file alias="distance.png">resources/res/drawable/distance.png</file>
+        <file alias="female.png">resources/res/drawable/female.png</file>
+        <file alias="good.png">resources/res/drawable/good.png</file>
+        <file alias="hrv.png">resources/res/drawable/hrv.png</file>
+        <file alias="male.png">resources/res/drawable/male.png</file>
+        <file alias="neut.png">resources/res/drawable/neut.png</file>
+    </qresource>
+</RCC>
